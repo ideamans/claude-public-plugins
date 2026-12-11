@@ -455,6 +455,29 @@
         "agent"
       ],
       "category": "productivity"
+    },
+    {
+      "name": "pixabay-cli",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/ideamans/pixabay-cli.git",
+        "path": "plugins/pixabay-cli"
+      },
+      "description": "Adds /pixabay-usage and /pixabay-install skills: search Pixabay's free stock photos, illustrations, vectors and videos, review candidates as a contact-sheet image, and download them with credit and licence notes.",
+      "homepage": "https://github.com/ideamans/pixabay-cli",
+      "repository": "https://github.com/ideamans/pixabay-cli",
+      "license": "MIT",
+      "keywords": [
+        "pixabay",
+        "stock-photos",
+        "stock-video",
+        "images",
+        "royalty-free",
+        "cli",
+        "llm",
+        "agent"
+      ],
+      "category": "productivity"
     }
   ]
 }
